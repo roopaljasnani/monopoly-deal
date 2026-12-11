@@ -1,0 +1,65 @@
+:root {
+  /* brand / table */
+  --game-green: #45a92f;
+  --game-green-dark: #173e27;
+  --game-orange: #f28a16;
+  --game-blue: #168ac5;
+  --game-pink: #ed3e86;
+  --game-yellow: #f4cb37;
+  --game-red: #e23b32;
+
+  --table-background: #17643f;
+  --table-light: #1f8a55;
+  --table-dark: #0f4a2e;
+  --panel-bg: rgba(8, 40, 24, 0.72);
+  --panel-border: rgba(255, 255, 255, 0.16);
+
+  --card-background: #ffffff;
+  --text-primary: #17221b;
+  --text-on-dark: #f4fff7;
+  --text-muted: rgba(244, 255, 247, 0.72);
+
+  --card-radius: 12px;
+  --card-ratio: 5 / 7;
+
+  /* property colours (single source for CSS; mirrored from game/cards/propertyGroups.ts) */
+  --c-brown: #955436;
+  --c-light-blue: #aae0fa;
+  --c-pink: #d93a96;
+  --c-orange: #f7941d;
+  --c-red: #ed1b24;
+  --c-yellow: #fef200;
+  --c-green: #1fb25a;
+  --c-dark-blue: #0072bb;
+  --c-railroad: #2b2a2c;
+  --c-utility: #cfe3a8;
+
+  /* player avatar colours */
+  --av-red: #e23b32;
+  --av-blue: #2b7fd6;
+  --av-green: #2fa44f;
+  --av-orange: #f28a16;
+  --av-purple: #8a4fc4;
+
+  --font-display: "Arial Rounded MT Bold", "Trebuchet MS", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Trebuchet MS", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+
+  --shadow-card: 0 2px 4px rgba(0, 0, 0, 0.35), 0 6px 14px rgba(0, 0, 0, 0.25);
+  --shadow-pop: 0 18px 50px rgba(0, 0, 0, 0.5);
+
+  /* responsive card widths used by <Card size> */
+  --w-xs: 46px;
+  --w-sm: 64px;
+  --w-md: 92px;
+  --w-lg: 140px;
+  --w-xl: 200px;
+}
+
+@media (max-width: 720px) {
+  :root {
+    --w-xs: 40px;
+    --w-sm: 54px;
+    --w-md: 84px;
+    --w-lg: 128px;
+  }
+}

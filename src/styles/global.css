@@ -1,0 +1,147 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--text-on-dark);
+  background: var(--game-green-dark);
+  -webkit-font-smoothing: antialiased;
+  overscroll-behavior: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+:focus-visible {
+  outline: 3px solid var(--game-yellow);
+  outline-offset: 2px;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  margin: 0;
+}
+
+/* felt table backdrop shared by all screens */
+.felt {
+  background:
+    radial-gradient(ellipse at 50% 35%, var(--table-light) 0%, var(--table-background) 55%, var(--table-dark) 100%);
+  position: relative;
+}
+
+.felt::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.055) 1px, transparent 1.2px);
+  background-size: 5px 5px;
+  pointer-events: none;
+}
+
+/* ------------------------------ buttons ------------------------------ */
+.btn {
+  --btn-bg: var(--game-orange);
+  --btn-fg: #1b1206;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  letter-spacing: 0.02em;
+  border: 0;
+  border-bottom: 4px solid rgba(0, 0, 0, 0.28);
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  padding: 0.7em 1.3em;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5em;
+  transition: transform 0.08s ease, filter 0.15s ease;
+  text-decoration: none;
+  user-select: none;
+}
+
+.btn:hover:not(:disabled) {
+  filter: brightness(1.08);
+}
+
+.btn:active:not(:disabled) {
+  transform: translateY(2px);
+  border-bottom-width: 2px;
+}
+
+.btn:disabled {
+  opacity: 0.45;
+  filter: grayscale(0.4);
+}
+
+.btn.primary {
+  --btn-bg: var(--game-yellow);
+}
+.btn.green {
+  --btn-bg: var(--game-green);
+  --btn-fg: #06210e;
+}
+.btn.blue {
+  --btn-bg: #3aa4de;
+  --btn-fg: #05263a;
+}
+.btn.red {
+  --btn-bg: var(--game-red);
+  --btn-fg: #fff;
+}
+.btn.ghost {
+  --btn-bg: rgba(255, 255, 255, 0.14);
+  --btn-fg: var(--text-on-dark);
+  border-bottom-color: rgba(0, 0, 0, 0.25);
+}
+.btn.small {
+  font-size: 0.85rem;
+  padding: 0.45em 0.95em;
+}
+.btn.large {
+  font-size: 1.25rem;
+  padding: 0.8em 1.8em;
+}
+
+/* ------------------------------ panels ------------------------------ */
+.panel {
+  background: var(--panel-bg);
+  border: 1px solid var(--panel-border);
+  border-radius: 16px;
+  backdrop-filter: blur(4px);
+}
+
+.screen {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px 16px 40px;
+  overflow-y: auto;
+}
+
+.screen-inner {
+  width: 100%;
+  max-width: 980px;
+  position: relative;
+  z-index: 1;
+}

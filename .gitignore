@@ -1,0 +1,8 @@
+node_modules
+dist
+*.local
+.DS_Store
+*.tsbuildinfo
+
+# Official product photos kept locally as reference. They are not part of the game.
+docs/
